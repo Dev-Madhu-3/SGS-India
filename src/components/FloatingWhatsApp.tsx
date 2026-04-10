@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Sparkles, Send, MessageSquare } from "lucide-react";
+import { Sparkles, MessageSquare } from "lucide-react";
 
 const FloatingWhatsApp = () => {
   const [isHovered, setIsHovered] = useState(false);
